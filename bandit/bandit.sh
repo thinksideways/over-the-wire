@@ -9,3 +9,14 @@ ssh -p 2220 bandit0@bandit.labs.overthewire.org
 
 # At level 0 you can find the password by listing directories and reading the readme.
 ls -lah && cat readme
+
+# Level 1: https://overthewire.org/wargames/bandit/bandit1.html
+# Level 1 is simple too, the password is held in a text file called "-" which can be read via
+# cat if you prepend the file name with a current directory denotation.
+ssh -p 2220 bandit1@bandit.labs.overthewire.org
+ls -lah && cat ./-
+
+# Level 2: https://overthewire.org/wargames/bandit/bandit2.html
+# Level 2 can be solved with the same `cat ./<filename>` trick as level 1 and a \ before each space in the file name
+ssh -p 2220 bandit2@bandit.labs.overthewire.org
+ls -lah && cat ./--spaces\ in\ this\ filename-- 
