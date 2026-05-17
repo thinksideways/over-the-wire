@@ -20,3 +20,8 @@ ls -lah && cat ./-
 # Level 2 can be solved with the same `cat ./<filename>` trick as level 1 and a \ before each space in the file name
 ssh -p 2220 bandit2@bandit.labs.overthewire.org
 ls -lah && cat ./--spaces\ in\ this\ filename-- 
+
+# Level 3: https://overthewire.org/wargames/bandit/bandit2.html
+# Level 3 introduces a file name that begins with "..." which can confuse your shell depending on how you try to reference it.
+ssh -p 2220 bandit3@bandit.labs.overthewire.org
+ls -lah && cat "...Hiding-From-You"
